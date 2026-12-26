@@ -1,0 +1,19 @@
+[
+  {
+    "repository": "crdroidandroid/android_device_google_spacecraft-kernels",
+    "target_path": "device/google/spacecraft-kernels"
+  },
+  {
+    "repository": "crdroidandroid/android_device_google_malibu",
+    "target_path": "device/google/malibu"
+  },
+  {
+    "repository": "crdroidandroid/android_vendor_bcr",
+    "target_path": "vendor/bcr"
+  },
+  {
+    "repository": "crdroidandroid/proprietary_vendor_google_camera",
+    "target_path": "vendor/google/camera",
+    "remote": "crdroid-gitlab"
+  }
+]
