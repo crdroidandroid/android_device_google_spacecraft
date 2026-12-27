@@ -66,7 +66,17 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/$(DEVICE_CODENAME)/vendor.prop
 
 # Recovery
 PRODUCT_COPY_FILES += \
-    $(DEVICE_PATH)/recovery/init.recovery.device.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.yogi.rc
+    $(DEVICE_PATH)/recovery/init.recovery.device.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.yogi.rc \
+    $(TARGET_KERNEL_DIR)/aoc_tbn_service_dev.ko:$(TARGET_COPY_OUT_RECOVERY)/root/modules/touch/aoc_tbn_service_dev.ko \
+    $(TARGET_KERNEL_DIR)/touch_bus_negotiator.ko:$(TARGET_COPY_OUT_RECOVERY)/root/modules/touch/touch_bus_negotiator.ko \
+    $(TARGET_KERNEL_DIR)/heatmap.ko:$(TARGET_COPY_OUT_RECOVERY)/root/modules/touch/heatmap.ko \
+    $(TARGET_KERNEL_DIR)/touch_offload.ko:$(TARGET_COPY_OUT_RECOVERY)/root/modules/touch/touch_offload.ko \
+    $(TARGET_KERNEL_DIR)/goog_touch_interface.ko:$(TARGET_COPY_OUT_RECOVERY)/root/modules/touch/goog_touch_interface.ko \
+    $(TARGET_KERNEL_DIR)/fst2.ko:$(TARGET_COPY_OUT_RECOVERY)/root/modules/touch/fst2.ko \
+    $(TARGET_KERNEL_DIR)/sec_touch.ko:$(TARGET_COPY_OUT_RECOVERY)/root/modules/touch/sec_touch.ko \
+    $(VENDOR_PATH)/proprietary/vendor/firmware/st_fts.ubin:$(TARGET_COPY_OUT_RECOVERY)/root/lib/firmware/st_fts.ubin \
+    $(VENDOR_PATH)/proprietary/vendor/firmware/s6e3ft0_img.bin:$(TARGET_COPY_OUT_RECOVERY)/root/lib/firmware/s6e3ft0_img.bin \
+    $(VENDOR_PATH)/proprietary/vendor/firmware/s6e3ft0_img_vrr.bin:$(TARGET_COPY_OUT_RECOVERY)/root/lib/firmware/s6e3ft0_img_vrr.bin
 
 # Satellite
 PRODUCT_COPY_FILES += \

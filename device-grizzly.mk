@@ -61,7 +61,16 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/$(DEVICE_CODENAME)/vendor.prop
 
 # Recovery
 PRODUCT_COPY_FILES += \
-    $(DEVICE_PATH)/recovery/init.recovery.device.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.grizzly.rc
+    $(DEVICE_PATH)/recovery/init.recovery.device.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.grizzly.rc \
+    $(TARGET_KERNEL_DIR)/aoc_tbn_service_dev.ko:$(TARGET_COPY_OUT_RECOVERY)/root/modules/touch/aoc_tbn_service_dev.ko \
+    $(TARGET_KERNEL_DIR)/touch_bus_negotiator.ko:$(TARGET_COPY_OUT_RECOVERY)/root/modules/touch/touch_bus_negotiator.ko \
+    $(TARGET_KERNEL_DIR)/heatmap.ko:$(TARGET_COPY_OUT_RECOVERY)/root/modules/touch/heatmap.ko \
+    $(TARGET_KERNEL_DIR)/touch_offload.ko:$(TARGET_COPY_OUT_RECOVERY)/root/modules/touch/touch_offload.ko \
+    $(TARGET_KERNEL_DIR)/goog_touch_interface.ko:$(TARGET_COPY_OUT_RECOVERY)/root/modules/touch/goog_touch_interface.ko \
+    $(TARGET_KERNEL_DIR)/syna_touch.ko:$(TARGET_COPY_OUT_RECOVERY)/root/modules/touch/syna_touch.ko \
+    $(VENDOR_PATH)/proprietary/vendor/firmware/synaptics_bz.img:$(TARGET_COPY_OUT_RECOVERY)/root/lib/firmware/synaptics_bz.img \
+    $(VENDOR_PATH)/proprietary/vendor/firmware/synaptics_cgy4.img:$(TARGET_COPY_OUT_RECOVERY)/root/lib/firmware/synaptics_cgy4.img \
+    $(VENDOR_PATH)/proprietary/vendor/firmware/synaptics_cgy4_vrr.img:$(TARGET_COPY_OUT_RECOVERY)/root/lib/firmware/synaptics_cgy4_vrr.img
 
 # Satellite
 PRODUCT_COPY_FILES += \

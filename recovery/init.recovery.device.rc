@@ -1,1 +1,26 @@
 import /init.recovery.${ro.board.platform}.rc
+
+on early-boot
+    exec u:r:modprobe:s0 -- /system/bin/insmod /modules/touch/aoc_tbn_service_dev.ko
+    exec u:r:modprobe:s0 -- /system/bin/insmod /modules/touch/touch_bus_negotiator.ko
+    exec u:r:modprobe:s0 -- /system/bin/insmod /modules/touch/heatmap.ko
+    exec u:r:modprobe:s0 -- /system/bin/insmod /modules/touch/touch_offload.ko
+    exec u:r:modprobe:s0 -- /system/bin/insmod /modules/touch/goog_touch_interface.ko
+
+on early-boot && property:ro.hardware=cubs
+    exec u:r:modprobe:s0 -- /system/bin/insmod /modules/touch/focal_touch.ko
+    exec u:r:modprobe:s0 -- /system/bin/insmod /modules/touch/syna_touch.ko
+    wait /sys/devices/virtual/goog_touch_interface/gti.0 5
+
+on early-boot && property:ro.hardware=grizzly
+    exec u:r:modprobe:s0 -- /system/bin/insmod /modules/touch/syna_touch.ko
+    wait /sys/devices/virtual/goog_touch_interface/gti.0 5
+
+on early-boot && property:ro.hardware=kodiak
+    exec u:r:modprobe:s0 -- /system/bin/insmod /modules/touch/syna_touch.ko
+    wait /sys/devices/virtual/goog_touch_interface/gti.0 5
+
+on early-boot && property:ro.hardware=yogi
+    exec u:r:modprobe:s0 -- /system/bin/insmod /modules/touch/fst2.ko
+    exec u:r:modprobe:s0 -- /system/bin/insmod /modules/touch/sec_touch.ko
+    wait /sys/devices/virtual/goog_touch_interface/gti.0 5
