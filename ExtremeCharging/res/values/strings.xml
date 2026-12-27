@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="extreme_charging_title">Extreme Charging</string>
+    <string name="extreme_charging_summary">Boost charging speed by pausing background tasks</string>
+    <string name="extreme_charging_switch_title">Use Extreme Charging</string>
+
+    <string name="extreme_charging_status_title">Status</string>
+    <string name="extreme_charging_status_active">Active — boosting charging speed</string>
+    <string name="extreme_charging_status_ready">Ready — toggle on to boost charging speed</string>
+    <string name="extreme_charging_status_unplugged">Plug in a charger to use Extreme Charging</string>
+    <string name="extreme_charging_status_above_threshold">Available when battery is below %1$d%%</string>
+    <string name="extreme_charging_status_unsupported">Not supported on this device</string>
+
+    <string name="extreme_charging_threshold_title">Auto-disable battery limit</string>
+    <string name="extreme_charging_threshold_summary">Turns off automatically at %1$d%%</string>
+
+    <string name="extreme_charging_footer">Extreme Charging pushes maximum supported charging speed while restricting background tasks to help manage heat. It requires a compatible USB-PD PPS charger and automatically turns off when unplugged or when the battery reaches the configured limit.</string>
+
+    <string name="extreme_charging_tile_on">On</string>
+    <string name="extreme_charging_tile_off">Off</string>
+    <string name="extreme_charging_tile_unplugged">Unplugged</string>
+    <string name="extreme_charging_tile_above_threshold">Above %1$d%%</string>
+</resources>

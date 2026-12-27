@@ -23,6 +23,10 @@ include device/google/malibu/common.mk
 PRODUCT_SYSTEM_SERVER_JARS_EXTRA += \
     system_ext:yogi-services
 
+# Extreme Charging
+PRODUCT_PACKAGES += \
+    ExtremeCharging
+
 # IMS
 PRODUCT_PACKAGES += \
     android.hardware.telephony.ims.prebuilt.xml

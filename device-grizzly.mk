@@ -19,6 +19,10 @@ endif
 # Inherit from malibu
 include device/google/malibu/common.mk
 
+# Extreme Charging
+PRODUCT_PACKAGES += \
+    ExtremeCharging
+
 # IMS
 PRODUCT_PACKAGES += \
     android.hardware.telephony.ims.prebuilt.xml
